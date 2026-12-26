@@ -1,7 +1,10 @@
 #EXTM3U
-#EXTVLCOPT:http-user-agent=WINK/1.28.2 (AndroidTV/9) HlsWinkPlayer
-#EXT-X-VERSION:3
-#EXT-X-STREAM-INF:BANDWIDTH=2096000
-http://flussonic.izone.az/azadazerbaycan/index.m3u8
-http://flussonic.azfiber.net/azadazerbaycan/video.m3u8
-http://51.210.110.78/11441/tracks-v1a1/mono.m3u8?token=D71B5E086E55
+#EXTINF:-1,ARB 24
+#EXTVLCOPT:http-referrer=https://tvstream.az
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+https://tvstream.az
+
+#EXTINF:-1,Xəzər TV
+#EXTVLCOPT:http-referrer=https://tvstream.az
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+https://tvstream.az
