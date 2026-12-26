@@ -1,7 +1,5 @@
 #EXTM3U
-#EXT-X-VERSION:3
-#EXT-X-TARGETDURATION:10
-#EXT-X-MEDIA-SEQUENCE:0
-#EXTINF:10.0,
-http://185.129.1.242/aztv/mpegts
-#EXT-X-ENDLIST
+#EXTINF:-1 tvg-id="AzTV.az" group-title="Azərbaycan",AzTV
+#EXTVLCOPT:http-referrer=https://yoda.az
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://str.yodacdn.net/azertv/video.m3u8
